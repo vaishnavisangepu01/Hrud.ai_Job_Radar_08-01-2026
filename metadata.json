@@ -1,0 +1,7 @@
+{
+  "name": "Job Radar – Advanced AI Job Scraper",
+  "description": "A high-performance job search and tracking dashboard for resume marketing teams, featuring real-time AI-powered job scraping and relevance scoring.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
